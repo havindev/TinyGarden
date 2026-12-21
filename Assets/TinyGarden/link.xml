@@ -1,0 +1,13 @@
+<linker>
+  <assembly fullname="Unity.XR.ARKit">
+    <type fullname="UnityEngine.XR.ARKit.ARKitSessionSubsystem"><method name="RegisterDescriptor" /></type>
+    <type fullname="UnityEngine.XR.ARKit.ARKitCameraSubsystem"><method name="Register" /></type>
+    <type fullname="UnityEngine.XR.ARKit.ARKitPlaneSubsystem"><method name="RegisterDescriptor" /></type>
+    <type fullname="UnityEngine.XR.ARKit.ARKitRaycastSubsystem"><method name="RegisterDescriptor" /></type>
+    <type fullname="UnityEngine.XR.ARKit.ARKitAnchorSubsystem"><method name="RegisterDescriptor" /></type>
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+  </assembly>
+</linker>
